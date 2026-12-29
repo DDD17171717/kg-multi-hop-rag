@@ -1,0 +1,9014 @@
+{
+  "BM25+A*": [
+    {
+      "id": "QC067",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "跨学科成果奖（2）",
+      "pred": "跨学科成果奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC066",
+      "lang": "en",
+      "hops": 3,
+      "gold": "深圳（3）",
+      "pred": "澳门（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.667
+    },
+    {
+      "id": "QC166",
+      "lang": "en",
+      "hops": 3,
+      "gold": "台北（6）",
+      "pred": "台北（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC085",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（3）",
+      "pred": "开源实践奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC076",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "苏州信息工程学院",
+      "pred": "苏州信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC023",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "杭州",
+      "pred": "杭州",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC159",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "杨勇",
+      "pred": "杨勇",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC145",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "何景明",
+      "pred": "何景明",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC069",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "西安信息工程学院",
+      "pred": "西安信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC038",
+      "lang": "en",
+      "hops": 3,
+      "gold": "北京（2）",
+      "pred": "北京（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC149",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京（5）",
+      "pred": "南京（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC137",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "跨学科成果奖（4）",
+      "pred": "跨学科成果奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC057",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（2）",
+      "pred": "开源实践奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC031",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "广州",
+      "pred": "广州",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC048",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杭州前沿技术公司",
+      "pred": "杭州前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC052",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港（2）",
+      "pred": "香港（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC161",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "刘若溪",
+      "pred": "刘若溪",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC034",
+      "lang": "en",
+      "hops": 2,
+      "gold": "上海人工智能实验室",
+      "pred": "上海人工智能实验室",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC097",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛前沿技术公司",
+      "pred": "青岛前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC012",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港",
+      "pred": "香港",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC050",
+      "lang": "en",
+      "hops": 3,
+      "gold": "厦门（2）",
+      "pred": "厦门（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC160",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "武汉智能计算研究院（2）",
+      "pred": "武汉智能计算研究院（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC015",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "杰出贡献奖",
+      "pred": "杰出贡献奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC075",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "高若溪",
+      "pred": "高若溪",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC148",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛（5）",
+      "pred": "青岛（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC164",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "武汉（6）",
+      "pred": "武汉（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC008",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛",
+      "pred": "青岛",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC162",
+      "lang": "en",
+      "hops": 3,
+      "gold": "西安（6）",
+      "pred": "西安（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC054",
+      "lang": "en",
+      "hops": 3,
+      "gold": "深圳（2）",
+      "pred": "深圳（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC046",
+      "lang": "en",
+      "hops": 2,
+      "gold": "广州（2）",
+      "pred": "广州（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC077",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "吴景明",
+      "pred": "吴景明",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC030",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2020年机器翻译学术论坛",
+      "pred": "2020年机器翻译学术论坛",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC025",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "最佳论文奖",
+      "pred": "最佳论文奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC092",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "西安（3）",
+      "pred": "西安（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC110",
+      "lang": "en",
+      "hops": 3,
+      "gold": "苏州（4）",
+      "pred": "苏州（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC114",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2016年数据工程学术论坛",
+      "pred": "2016年数据工程学术论坛",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC128",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2019年人工智能研讨会",
+      "pred": "2019年人工智能研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC143",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "北京（5）",
+      "pred": "北京（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC061",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "陈静",
+      "pred": "陈静",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC009",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "武汉",
+      "pred": "武汉",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC151",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "青年创新奖（4）",
+      "pred": "青年创新奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC018",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都",
+      "pred": "成都",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC102",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都（4）",
+      "pred": "成都（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC084",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州信息工程学院",
+      "pred": "广州信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC060",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "南京（2）",
+      "pred": "南京（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC141",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（4）",
+      "pred": "开源实践奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC158",
+      "lang": "en",
+      "hops": 2,
+      "gold": "北京（6）",
+      "pred": "北京（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC150",
+      "lang": "en",
+      "hops": 3,
+      "gold": "青岛（6）",
+      "pred": "青岛（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC024",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "厦门",
+      "pred": "厦门",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC156",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2021年人工智能研讨会",
+      "pred": "2021年人工智能研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC152",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "杭州（6）",
+      "pred": "杭州（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC133",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "徐洋",
+      "pred": "徐洋",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC079",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "南京（3）",
+      "pred": "南京（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC016",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2021年知识图谱国际会议",
+      "pred": "2021年知识图谱国际会议",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC051",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "青岛（2）",
+      "pred": "青岛（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC027",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "深圳前沿技术公司",
+      "pred": "深圳前沿技术公司",
+      "abstain": false,
+      "conf": 0.635,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC041",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "深圳数字人文中心",
+      "pred": "深圳数字人文中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC093",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "厦门（4）",
+      "pred": "厦门（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC144",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杭州（5）",
+      "pred": "杭州（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC117",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "周杰",
+      "pred": "周杰",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC163",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "厦门（6）",
+      "pred": "厦门（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC064",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "台北（3）",
+      "pred": "台北（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC101",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "台北（4）",
+      "pred": "台北（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC139",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "苏州交叉创新平台（2）",
+      "pred": "苏州交叉创新平台（2）",
+      "abstain": false,
+      "conf": 0.638,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC154",
+      "lang": "en",
+      "hops": 2,
+      "gold": "西安交叉创新平台（2）",
+      "pred": "西安交叉创新平台（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC153",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京知识工程研究所（2）",
+      "pred": "南京知识工程研究所（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC058",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2024年机器翻译国际会议",
+      "pred": "2024年机器翻译国际会议",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC130",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都（5）",
+      "pred": "成都（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC105",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "马洋",
+      "pred": "马洋",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC136",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港（5）",
+      "pred": "香港（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC056",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "西安数字人文中心",
+      "pred": "西安数字人文中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC002",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2021年知识图谱研讨会",
+      "pred": "2021年知识图谱研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC088",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "北京（3）",
+      "pred": "北京（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC134",
+      "lang": "en",
+      "hops": 3,
+      "gold": "苏州（5）",
+      "pred": "苏州（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC109",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青年创新奖（3）",
+      "pred": "青年创新奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC119",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "徐雨桐",
+      "pred": "徐雨桐",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC073",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州（3）",
+      "pred": "广州（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC070",
+      "lang": "en",
+      "hops": 2,
+      "gold": "上海前沿技术公司",
+      "pred": "上海前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC071",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "卓越研究奖（2）",
+      "pred": "卓越研究奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC055",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "苏州前沿技术公司",
+      "pred": "杭州（2）",
+      "abstain": false,
+      "conf": 0.669,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC037",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "成都（2）",
+      "pred": "成都（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC094",
+      "lang": "en",
+      "hops": 3,
+      "gold": "北京（4）",
+      "pred": "北京（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC138",
+      "lang": "en",
+      "hops": 3,
+      "gold": "武汉（5）",
+      "pred": "武汉（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC042",
+      "lang": "en",
+      "hops": 2,
+      "gold": "苏州智能计算研究院",
+      "pred": "苏州智能计算研究院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC121",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京（4）",
+      "pred": "南京（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC000",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "成都信息工程学院",
+      "pred": "成都信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC120",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "澳门（4）",
+      "pred": "澳门（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC014",
+      "lang": "en",
+      "hops": 2,
+      "gold": "青岛智能计算研究院",
+      "pred": "青岛智能计算研究院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC115",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "西安（4）",
+      "pred": "西安（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC035",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵静",
+      "pred": "赵静",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC082",
+      "lang": "en",
+      "hops": 3,
+      "gold": "香港（3）",
+      "pred": "香港（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC062",
+      "lang": "en",
+      "hops": 2,
+      "gold": "厦门数字人文中心",
+      "pred": "厦门数字人文中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC007",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵若溪",
+      "pred": "赵若溪",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC111",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "成都交叉创新平台",
+      "pred": "武汉（2）",
+      "abstain": false,
+      "conf": 0.652,
+      "path_f1": 0.333
+    },
+    {
+      "id": "QC155",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "最佳论文奖（4）",
+      "pred": "最佳论文奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC087",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "厦门（3）",
+      "pred": "厦门（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC107",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "广州（4）",
+      "pred": "广州（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC029",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖",
+      "pred": "开源实践奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC021",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "李静",
+      "pred": "李静",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC081",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "最佳论文奖（2）",
+      "pred": "最佳论文奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC045",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "澳门（2）",
+      "pred": "澳门（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC135",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "西安（5）",
+      "pred": "西安（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC113",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杰出贡献奖（3）",
+      "pred": "杰出贡献奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC004",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "上海",
+      "pred": "上海",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC125",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "杭州人工智能实验室（2）",
+      "pred": "杭州人工智能实验室（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC108",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "深圳（4）",
+      "pred": "深圳（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC013",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛信息工程学院",
+      "pred": "青岛信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC147",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "陈知行",
+      "pred": "陈知行",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC142",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2017年机器翻译国际会议",
+      "pred": "2017年机器翻译国际会议",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC118",
+      "lang": "en",
+      "hops": 2,
+      "gold": "深圳交叉创新平台（2）",
+      "pred": "深圳交叉创新平台（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC129",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "澳门（5）",
+      "pred": "澳门（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC132",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "厦门智能计算研究院（2）",
+      "pred": "厦门智能计算研究院（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC089",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "周承宇",
+      "pred": "周承宇",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC123",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "最佳论文奖（3）",
+      "pred": "最佳论文奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC010",
+      "lang": "en",
+      "hops": 3,
+      "gold": "西安",
+      "pred": "西安",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC167",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "上海智能计算研究院（2）",
+      "pred": "上海智能计算研究院（2）",
+      "abstain": false,
+      "conf": 0.634,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC040",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "上海（2）",
+      "pred": "上海（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC059",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "台北（2）",
+      "pred": "台北（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC020",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州前沿技术公司",
+      "pred": "广州前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC103",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵望舒",
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U003",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "刘静",
+      "abstain": false,
+      "conf": 0.9,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U027",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "武汉交叉创新平台",
+      "abstain": false,
+      "conf": 0.724,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U010",
+      "lang": "lres",
+      "hops": 3,
+      "gold": null,
+      "pred": "高杰",
+      "abstain": false,
+      "conf": 0.63,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U016",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "成都交叉创新平台",
+      "abstain": false,
+      "conf": 0.869,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U015",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "成都（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U004",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "台北",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U007",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "杭州（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U021",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "王安澜",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U008",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "吴勇",
+      "abstain": false,
+      "conf": 0.878,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U029",
+      "lang": "lres",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（2）",
+      "abstain": false,
+      "conf": 0.652,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U000",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "《潮汐笔记》",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U011",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U014",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "王望舒",
+      "abstain": false,
+      "conf": 0.822,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U002",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "开源实践奖",
+      "abstain": false,
+      "conf": 0.516,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U012",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "武汉知识工程研究所",
+      "abstain": false,
+      "conf": 0.664,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U023",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "广州（5）",
+      "abstain": false,
+      "conf": 0.996,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U019",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "上海（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U024",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "2024年自然语言处理研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U017",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "黄文博",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U018",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "最佳论文奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U009",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "黄晨曦",
+      "abstain": false,
+      "conf": 0.846,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U025",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U026",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "上海智能计算研究院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U013",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U005",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U028",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "马晨曦",
+      "abstain": false,
+      "conf": 0.818,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U001",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "西安（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U006",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "成都人工智能实验室",
+      "abstain": false,
+      "conf": 0.717,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U022",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "台北（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U020",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "李思远",
+      "abstain": false,
+      "conf": 0.738,
+      "path_f1": 0.0
+    }
+  ],
+  "BM25+A*+GA": [
+    {
+      "id": "QC067",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "跨学科成果奖（2）",
+      "pred": "跨学科成果奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC066",
+      "lang": "en",
+      "hops": 3,
+      "gold": "深圳（3）",
+      "pred": "澳门（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.667
+    },
+    {
+      "id": "QC166",
+      "lang": "en",
+      "hops": 3,
+      "gold": "台北（6）",
+      "pred": "台北（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC085",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（3）",
+      "pred": "开源实践奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC076",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "苏州信息工程学院",
+      "pred": "苏州信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC023",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "杭州",
+      "pred": "杭州",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC159",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "杨勇",
+      "pred": "杨勇",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC145",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "何景明",
+      "pred": "何景明",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC069",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "西安信息工程学院",
+      "pred": "西安信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC038",
+      "lang": "en",
+      "hops": 3,
+      "gold": "北京（2）",
+      "pred": "北京（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC149",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京（5）",
+      "pred": "南京（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC137",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "跨学科成果奖（4）",
+      "pred": "跨学科成果奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC057",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（2）",
+      "pred": "开源实践奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC031",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "广州",
+      "pred": "广州",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC048",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杭州前沿技术公司",
+      "pred": "杭州前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC052",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港（2）",
+      "pred": "香港（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC161",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "刘若溪",
+      "pred": "刘若溪",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC034",
+      "lang": "en",
+      "hops": 2,
+      "gold": "上海人工智能实验室",
+      "pred": "上海人工智能实验室",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC097",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛前沿技术公司",
+      "pred": "青岛前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC012",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港",
+      "pred": "香港",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC050",
+      "lang": "en",
+      "hops": 3,
+      "gold": "厦门（2）",
+      "pred": "厦门（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC160",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "武汉智能计算研究院（2）",
+      "pred": "武汉智能计算研究院（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC015",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "杰出贡献奖",
+      "pred": "杰出贡献奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC075",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "高若溪",
+      "pred": "高若溪",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC148",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛（5）",
+      "pred": "青岛（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC164",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "武汉（6）",
+      "pred": "武汉（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC008",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛",
+      "pred": "青岛",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC162",
+      "lang": "en",
+      "hops": 3,
+      "gold": "西安（6）",
+      "pred": "西安（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC054",
+      "lang": "en",
+      "hops": 3,
+      "gold": "深圳（2）",
+      "pred": "深圳（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC046",
+      "lang": "en",
+      "hops": 2,
+      "gold": "广州（2）",
+      "pred": "广州（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC077",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "吴景明",
+      "pred": "吴景明",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC030",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2020年机器翻译学术论坛",
+      "pred": "2020年机器翻译学术论坛",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC025",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "最佳论文奖",
+      "pred": "最佳论文奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC092",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "西安（3）",
+      "pred": "西安（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC110",
+      "lang": "en",
+      "hops": 3,
+      "gold": "苏州（4）",
+      "pred": "苏州（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC114",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2016年数据工程学术论坛",
+      "pred": "2016年数据工程学术论坛",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC128",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2019年人工智能研讨会",
+      "pred": "2019年人工智能研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC143",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "北京（5）",
+      "pred": "北京（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC061",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "陈静",
+      "pred": "陈静",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC009",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "武汉",
+      "pred": "武汉",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC151",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "青年创新奖（4）",
+      "pred": "青年创新奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC018",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都",
+      "pred": "成都",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC102",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都（4）",
+      "pred": "成都（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC084",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州信息工程学院",
+      "pred": "广州信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC060",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "南京（2）",
+      "pred": "南京（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC141",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（4）",
+      "pred": "开源实践奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC158",
+      "lang": "en",
+      "hops": 2,
+      "gold": "北京（6）",
+      "pred": "北京（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC150",
+      "lang": "en",
+      "hops": 3,
+      "gold": "青岛（6）",
+      "pred": "青岛（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC024",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "厦门",
+      "pred": "厦门",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC156",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2021年人工智能研讨会",
+      "pred": "2021年人工智能研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC152",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "杭州（6）",
+      "pred": "杭州（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC133",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "徐洋",
+      "pred": "徐洋",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC079",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "南京（3）",
+      "pred": "南京（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC016",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2021年知识图谱国际会议",
+      "pred": "2021年知识图谱国际会议",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC051",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "青岛（2）",
+      "pred": "青岛（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC027",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "深圳前沿技术公司",
+      "pred": "赵若溪",
+      "abstain": false,
+      "conf": 0.977,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC041",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "深圳数字人文中心",
+      "pred": "深圳数字人文中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC093",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "厦门（4）",
+      "pred": "厦门（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC144",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杭州（5）",
+      "pred": "杭州（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC117",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "周杰",
+      "pred": "周杰",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC163",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "厦门（6）",
+      "pred": "厦门（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC064",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "台北（3）",
+      "pred": "台北（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC101",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "台北（4）",
+      "pred": "台北（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC139",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "苏州交叉创新平台（2）",
+      "pred": "赵超",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC154",
+      "lang": "en",
+      "hops": 2,
+      "gold": "西安交叉创新平台（2）",
+      "pred": "西安交叉创新平台（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC153",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京知识工程研究所（2）",
+      "pred": "南京知识工程研究所（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC058",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2024年机器翻译国际会议",
+      "pred": "2024年机器翻译国际会议",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC130",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都（5）",
+      "pred": "成都（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC105",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "马洋",
+      "pred": "马洋",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC136",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港（5）",
+      "pred": "香港（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC056",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "西安数字人文中心",
+      "pred": "西安数字人文中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC002",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2021年知识图谱研讨会",
+      "pred": "2021年知识图谱研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC088",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "北京（3）",
+      "pred": "北京（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC134",
+      "lang": "en",
+      "hops": 3,
+      "gold": "苏州（5）",
+      "pred": "苏州（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC109",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青年创新奖（3）",
+      "pred": "青年创新奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC119",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "徐雨桐",
+      "pred": "徐雨桐",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC073",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州（3）",
+      "pred": "广州（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC070",
+      "lang": "en",
+      "hops": 2,
+      "gold": "上海前沿技术公司",
+      "pred": "上海前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC071",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "卓越研究奖（2）",
+      "pred": "卓越研究奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC055",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "苏州前沿技术公司",
+      "pred": "北京知识工程研究所",
+      "abstain": false,
+      "conf": 0.953,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC037",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "成都（2）",
+      "pred": "成都（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC094",
+      "lang": "en",
+      "hops": 3,
+      "gold": "北京（4）",
+      "pred": "北京（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC138",
+      "lang": "en",
+      "hops": 3,
+      "gold": "武汉（5）",
+      "pred": "武汉（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC042",
+      "lang": "en",
+      "hops": 2,
+      "gold": "苏州智能计算研究院",
+      "pred": "苏州智能计算研究院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC121",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京（4）",
+      "pred": "南京（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC000",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "成都信息工程学院",
+      "pred": "成都信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC120",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "澳门（4）",
+      "pred": "澳门（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC014",
+      "lang": "en",
+      "hops": 2,
+      "gold": "青岛智能计算研究院",
+      "pred": "青岛智能计算研究院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC115",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "西安（4）",
+      "pred": "西安（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC035",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵静",
+      "pred": "赵静",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC082",
+      "lang": "en",
+      "hops": 3,
+      "gold": "香港（3）",
+      "pred": "香港（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC062",
+      "lang": "en",
+      "hops": 2,
+      "gold": "厦门数字人文中心",
+      "pred": "厦门数字人文中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC007",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵若溪",
+      "pred": "赵若溪",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC111",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "成都交叉创新平台",
+      "pred": "孙望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC155",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "最佳论文奖（4）",
+      "pred": "最佳论文奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC087",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "厦门（3）",
+      "pred": "厦门（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC107",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "广州（4）",
+      "pred": "广州（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC029",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖",
+      "pred": "开源实践奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC021",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "李静",
+      "pred": "李静",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC081",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "最佳论文奖（2）",
+      "pred": "最佳论文奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC045",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "澳门（2）",
+      "pred": "澳门（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC135",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "西安（5）",
+      "pred": "西安（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC113",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杰出贡献奖（3）",
+      "pred": "杰出贡献奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC004",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "上海",
+      "pred": "上海",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC125",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "杭州人工智能实验室（2）",
+      "pred": "杭州人工智能实验室（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC108",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "深圳（4）",
+      "pred": "深圳（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC013",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛信息工程学院",
+      "pred": "青岛信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC147",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "陈知行",
+      "pred": "陈知行",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC142",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2017年机器翻译国际会议",
+      "pred": "2017年机器翻译国际会议",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC118",
+      "lang": "en",
+      "hops": 2,
+      "gold": "深圳交叉创新平台（2）",
+      "pred": "深圳交叉创新平台（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC129",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "澳门（5）",
+      "pred": "澳门（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC132",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "厦门智能计算研究院（2）",
+      "pred": "厦门智能计算研究院（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC089",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "周承宇",
+      "pred": "周承宇",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC123",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "最佳论文奖（3）",
+      "pred": "最佳论文奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC010",
+      "lang": "en",
+      "hops": 3,
+      "gold": "西安",
+      "pred": "西安",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC167",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "上海智能计算研究院（2）",
+      "pred": "上海智能计算研究院（2）",
+      "abstain": false,
+      "conf": 0.634,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC040",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "上海（2）",
+      "pred": "上海（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC059",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "台北（2）",
+      "pred": "台北（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC020",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州前沿技术公司",
+      "pred": "广州前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC103",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵望舒",
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U003",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "徐书瑶",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U027",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "武汉交叉创新平台",
+      "abstain": false,
+      "conf": 0.724,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U010",
+      "lang": "lres",
+      "hops": 3,
+      "gold": null,
+      "pred": "马晨曦",
+      "abstain": false,
+      "conf": 0.984,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U016",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "成都交叉创新平台",
+      "abstain": false,
+      "conf": 0.869,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U015",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "成都（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U004",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "台北",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U007",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "杭州（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U021",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "王安澜",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U008",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "吴勇",
+      "abstain": false,
+      "conf": 0.878,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U029",
+      "lang": "lres",
+      "hops": 3,
+      "gold": null,
+      "pred": "郭承宇",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U000",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "《潮汐笔记》",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U011",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U014",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "王望舒",
+      "abstain": false,
+      "conf": 0.822,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U002",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "上海数据科学中心（2）",
+      "abstain": false,
+      "conf": 0.784,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U012",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "北京交叉创新平台",
+      "abstain": false,
+      "conf": 0.776,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U023",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "广州（5）",
+      "abstain": false,
+      "conf": 0.996,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U019",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "上海（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U024",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "2024年自然语言处理研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U017",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "黄文博",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U018",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "最佳论文奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U009",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "黄晨曦",
+      "abstain": false,
+      "conf": 0.846,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U025",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U026",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "上海智能计算研究院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U013",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U005",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U028",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "马晨曦",
+      "abstain": false,
+      "conf": 0.818,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U001",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "西安（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U006",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "青岛数字人文中心",
+      "abstain": false,
+      "conf": 0.807,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U022",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "台北（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U020",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "厦门人工智能实验室",
+      "abstain": false,
+      "conf": 0.793,
+      "path_f1": 0.0
+    }
+  ],
+  "BM25+MCTS+GA": [
+    {
+      "id": "QC067",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "跨学科成果奖（2）",
+      "pred": "跨学科成果奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC066",
+      "lang": "en",
+      "hops": 3,
+      "gold": "深圳（3）",
+      "pred": "澳门（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.667
+    },
+    {
+      "id": "QC166",
+      "lang": "en",
+      "hops": 3,
+      "gold": "台北（6）",
+      "pred": "台北（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC085",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（3）",
+      "pred": "开源实践奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC076",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "苏州信息工程学院",
+      "pred": "苏州信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC023",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "杭州",
+      "pred": "杭州",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC159",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "杨勇",
+      "pred": "杨勇",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC145",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "何景明",
+      "pred": "何景明",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC069",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "西安信息工程学院",
+      "pred": "西安信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC038",
+      "lang": "en",
+      "hops": 3,
+      "gold": "北京（2）",
+      "pred": "北京（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC149",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京（5）",
+      "pred": "南京（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC137",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "跨学科成果奖（4）",
+      "pred": "跨学科成果奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC057",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（2）",
+      "pred": "开源实践奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC031",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "广州",
+      "pred": "广州",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC048",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杭州前沿技术公司",
+      "pred": "杭州前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC052",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港（2）",
+      "pred": "香港（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC161",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "刘若溪",
+      "pred": "刘若溪",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC034",
+      "lang": "en",
+      "hops": 2,
+      "gold": "上海人工智能实验室",
+      "pred": "上海人工智能实验室",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC097",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛前沿技术公司",
+      "pred": "青岛前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC012",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港",
+      "pred": "香港",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC050",
+      "lang": "en",
+      "hops": 3,
+      "gold": "厦门（2）",
+      "pred": "厦门（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC160",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "武汉智能计算研究院（2）",
+      "pred": "武汉智能计算研究院（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC015",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "杰出贡献奖",
+      "pred": "杰出贡献奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC075",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "高若溪",
+      "pred": "高若溪",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC148",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛（5）",
+      "pred": "青岛（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC164",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "武汉（6）",
+      "pred": "武汉（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC008",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛",
+      "pred": "青岛",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC162",
+      "lang": "en",
+      "hops": 3,
+      "gold": "西安（6）",
+      "pred": "西安（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC054",
+      "lang": "en",
+      "hops": 3,
+      "gold": "深圳（2）",
+      "pred": "深圳（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC046",
+      "lang": "en",
+      "hops": 2,
+      "gold": "广州（2）",
+      "pred": "广州（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC077",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "吴景明",
+      "pred": "吴景明",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC030",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2020年机器翻译学术论坛",
+      "pred": "2020年机器翻译学术论坛",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC025",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "最佳论文奖",
+      "pred": "最佳论文奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC092",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "西安（3）",
+      "pred": "西安（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC110",
+      "lang": "en",
+      "hops": 3,
+      "gold": "苏州（4）",
+      "pred": "苏州（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC114",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2016年数据工程学术论坛",
+      "pred": "2016年数据工程学术论坛",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC128",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2019年人工智能研讨会",
+      "pred": "2019年人工智能研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC143",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "北京（5）",
+      "pred": "北京（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC061",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "陈静",
+      "pred": "陈静",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC009",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "武汉",
+      "pred": "武汉",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC151",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "青年创新奖（4）",
+      "pred": "青年创新奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC018",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都",
+      "pred": "成都",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC102",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都（4）",
+      "pred": "成都（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC084",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州信息工程学院",
+      "pred": "广州信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC060",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "南京（2）",
+      "pred": "南京（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC141",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（4）",
+      "pred": "开源实践奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC158",
+      "lang": "en",
+      "hops": 2,
+      "gold": "北京（6）",
+      "pred": "北京（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC150",
+      "lang": "en",
+      "hops": 3,
+      "gold": "青岛（6）",
+      "pred": "青岛（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC024",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "厦门",
+      "pred": "厦门",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC156",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2021年人工智能研讨会",
+      "pred": "2021年人工智能研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC152",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "杭州（6）",
+      "pred": "杭州（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC133",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "徐洋",
+      "pred": "徐洋",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC079",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "南京（3）",
+      "pred": "南京（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC016",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2021年知识图谱国际会议",
+      "pred": "2021年知识图谱国际会议",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC051",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "青岛（2）",
+      "pred": "青岛（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC027",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "深圳前沿技术公司",
+      "pred": "赵若溪",
+      "abstain": false,
+      "conf": 0.977,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC041",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "深圳数字人文中心",
+      "pred": "深圳数字人文中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC093",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "厦门（4）",
+      "pred": "厦门（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC144",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杭州（5）",
+      "pred": "杭州（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC117",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "周杰",
+      "pred": "周杰",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC163",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "厦门（6）",
+      "pred": "厦门（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC064",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "台北（3）",
+      "pred": "台北（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC101",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "台北（4）",
+      "pred": "台北（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC139",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "苏州交叉创新平台（2）",
+      "pred": "郭景明",
+      "abstain": false,
+      "conf": 0.99,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC154",
+      "lang": "en",
+      "hops": 2,
+      "gold": "西安交叉创新平台（2）",
+      "pred": "西安交叉创新平台（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC153",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京知识工程研究所（2）",
+      "pred": "南京知识工程研究所（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC058",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2024年机器翻译国际会议",
+      "pred": "2024年机器翻译国际会议",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC130",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都（5）",
+      "pred": "成都（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC105",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "马洋",
+      "pred": "马洋",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC136",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港（5）",
+      "pred": "香港（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC056",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "西安数字人文中心",
+      "pred": "西安数字人文中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC002",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2021年知识图谱研讨会",
+      "pred": "2021年知识图谱研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC088",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "北京（3）",
+      "pred": "北京（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC134",
+      "lang": "en",
+      "hops": 3,
+      "gold": "苏州（5）",
+      "pred": "苏州（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC109",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青年创新奖（3）",
+      "pred": "青年创新奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC119",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "徐雨桐",
+      "pred": "徐雨桐",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC073",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州（3）",
+      "pred": "广州（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC070",
+      "lang": "en",
+      "hops": 2,
+      "gold": "上海前沿技术公司",
+      "pred": "上海前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC071",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "卓越研究奖（2）",
+      "pred": "卓越研究奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC055",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "苏州前沿技术公司",
+      "pred": "孙勇",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC037",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "成都（2）",
+      "pred": "成都（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC094",
+      "lang": "en",
+      "hops": 3,
+      "gold": "北京（4）",
+      "pred": "北京（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC138",
+      "lang": "en",
+      "hops": 3,
+      "gold": "武汉（5）",
+      "pred": "武汉（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC042",
+      "lang": "en",
+      "hops": 2,
+      "gold": "苏州智能计算研究院",
+      "pred": "苏州智能计算研究院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC121",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京（4）",
+      "pred": "南京（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC000",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "成都信息工程学院",
+      "pred": "成都信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC120",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "澳门（4）",
+      "pred": "澳门（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC014",
+      "lang": "en",
+      "hops": 2,
+      "gold": "青岛智能计算研究院",
+      "pred": "青岛智能计算研究院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC115",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "西安（4）",
+      "pred": "西安（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC035",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵静",
+      "pred": "赵静",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC082",
+      "lang": "en",
+      "hops": 3,
+      "gold": "香港（3）",
+      "pred": "香港（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC062",
+      "lang": "en",
+      "hops": 2,
+      "gold": "厦门数字人文中心",
+      "pred": "厦门数字人文中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC007",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵若溪",
+      "pred": "赵若溪",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC111",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "成都交叉创新平台",
+      "pred": "孙望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC155",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "最佳论文奖（4）",
+      "pred": "最佳论文奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC087",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "厦门（3）",
+      "pred": "厦门（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC107",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "广州（4）",
+      "pred": "广州（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC029",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖",
+      "pred": "开源实践奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC021",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "李静",
+      "pred": "李静",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC081",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "最佳论文奖（2）",
+      "pred": "最佳论文奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC045",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "澳门（2）",
+      "pred": "澳门（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC135",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "西安（5）",
+      "pred": "西安（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC113",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杰出贡献奖（3）",
+      "pred": "杰出贡献奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC004",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "上海",
+      "pred": "上海",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC125",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "杭州人工智能实验室（2）",
+      "pred": "杭州人工智能实验室（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC108",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "深圳（4）",
+      "pred": "深圳（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC013",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛信息工程学院",
+      "pred": "青岛信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC147",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "陈知行",
+      "pred": "陈知行",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC142",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2017年机器翻译国际会议",
+      "pred": "2017年机器翻译国际会议",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC118",
+      "lang": "en",
+      "hops": 2,
+      "gold": "深圳交叉创新平台（2）",
+      "pred": "深圳交叉创新平台（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC129",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "澳门（5）",
+      "pred": "澳门（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC132",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "厦门智能计算研究院（2）",
+      "pred": "厦门智能计算研究院（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC089",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "周承宇",
+      "pred": "周承宇",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC123",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "最佳论文奖（3）",
+      "pred": "最佳论文奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC010",
+      "lang": "en",
+      "hops": 3,
+      "gold": "西安",
+      "pred": "西安",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC167",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "上海智能计算研究院（2）",
+      "pred": "郭承宇",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC040",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "上海（2）",
+      "pred": "上海（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC059",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "台北（2）",
+      "pred": "台北（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC020",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州前沿技术公司",
+      "pred": "广州前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC103",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵望舒",
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U003",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "徐书瑶",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U027",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "武汉交叉创新平台",
+      "abstain": false,
+      "conf": 0.724,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U010",
+      "lang": "lres",
+      "hops": 3,
+      "gold": null,
+      "pred": "马晨曦",
+      "abstain": false,
+      "conf": 0.984,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U016",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "成都交叉创新平台",
+      "abstain": false,
+      "conf": 0.869,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U015",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "成都（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U004",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "台北",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U007",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "杭州（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U021",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "王安澜",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U008",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "吴勇",
+      "abstain": false,
+      "conf": 0.878,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U029",
+      "lang": "lres",
+      "hops": 3,
+      "gold": null,
+      "pred": "苏州知识工程研究所",
+      "abstain": false,
+      "conf": 0.925,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U000",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "《潮汐笔记》",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U011",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U014",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "王望舒",
+      "abstain": false,
+      "conf": 0.822,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U002",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "开源实践奖",
+      "abstain": false,
+      "conf": 0.516,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U012",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "武汉知识工程研究所",
+      "abstain": false,
+      "conf": 0.664,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U023",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "广州（5）",
+      "abstain": false,
+      "conf": 0.996,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U019",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "上海（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U024",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "2024年自然语言处理研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U017",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "黄文博",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U018",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "最佳论文奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U009",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "黄晨曦",
+      "abstain": false,
+      "conf": 0.846,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U025",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U026",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "上海智能计算研究院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U013",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U005",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U028",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "马晨曦",
+      "abstain": false,
+      "conf": 0.818,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U001",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "西安（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U006",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "成都人工智能实验室",
+      "abstain": false,
+      "conf": 0.717,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U022",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "台北（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U020",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "李思远",
+      "abstain": false,
+      "conf": 0.738,
+      "path_f1": 0.0
+    }
+  ],
+  "Full-无校准核验": [
+    {
+      "id": "QC067",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "跨学科成果奖（2）",
+      "pred": "跨学科成果奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC066",
+      "lang": "en",
+      "hops": 3,
+      "gold": "深圳（3）",
+      "pred": "澳门（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.667
+    },
+    {
+      "id": "QC166",
+      "lang": "en",
+      "hops": 3,
+      "gold": "台北（6）",
+      "pred": "台北（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC085",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（3）",
+      "pred": "开源实践奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC076",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "苏州信息工程学院",
+      "pred": "苏州信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC023",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "杭州",
+      "pred": "杭州",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC159",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "杨勇",
+      "pred": "杨勇",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC145",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "何景明",
+      "pred": "何景明",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC069",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "西安信息工程学院",
+      "pred": "西安信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC038",
+      "lang": "en",
+      "hops": 3,
+      "gold": "北京（2）",
+      "pred": "北京（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC149",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京（5）",
+      "pred": "南京（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC137",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "跨学科成果奖（4）",
+      "pred": "跨学科成果奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC057",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（2）",
+      "pred": "开源实践奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC031",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "广州",
+      "pred": "广州",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC048",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杭州前沿技术公司",
+      "pred": "杭州前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC052",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港（2）",
+      "pred": "香港（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC161",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "刘若溪",
+      "pred": "刘若溪",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC034",
+      "lang": "en",
+      "hops": 2,
+      "gold": "上海人工智能实验室",
+      "pred": "上海人工智能实验室",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC097",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛前沿技术公司",
+      "pred": "青岛前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC012",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港",
+      "pred": "香港",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC050",
+      "lang": "en",
+      "hops": 3,
+      "gold": "厦门（2）",
+      "pred": "厦门（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC160",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "武汉智能计算研究院（2）",
+      "pred": "武汉智能计算研究院（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC015",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "杰出贡献奖",
+      "pred": "杰出贡献奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC075",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "高若溪",
+      "pred": "高若溪",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC148",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛（5）",
+      "pred": "青岛（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC164",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "武汉（6）",
+      "pred": "武汉（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC008",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛",
+      "pred": "青岛",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC162",
+      "lang": "en",
+      "hops": 3,
+      "gold": "西安（6）",
+      "pred": "西安（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC054",
+      "lang": "en",
+      "hops": 3,
+      "gold": "深圳（2）",
+      "pred": "深圳（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC046",
+      "lang": "en",
+      "hops": 2,
+      "gold": "广州（2）",
+      "pred": "广州（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC077",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "吴景明",
+      "pred": "吴景明",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC030",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2020年机器翻译学术论坛",
+      "pred": "2020年机器翻译学术论坛",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC025",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "最佳论文奖",
+      "pred": "最佳论文奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC092",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "西安（3）",
+      "pred": "西安（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC110",
+      "lang": "en",
+      "hops": 3,
+      "gold": "苏州（4）",
+      "pred": "苏州（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC114",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2016年数据工程学术论坛",
+      "pred": "2016年数据工程学术论坛",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC128",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2019年人工智能研讨会",
+      "pred": "2019年人工智能研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC143",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "北京（5）",
+      "pred": "北京（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC061",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "陈静",
+      "pred": "陈静",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC009",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "武汉",
+      "pred": "武汉",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC151",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "青年创新奖（4）",
+      "pred": "青年创新奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC018",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都",
+      "pred": "成都",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC102",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都（4）",
+      "pred": "成都（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC084",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州信息工程学院",
+      "pred": "广州信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC060",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "南京（2）",
+      "pred": "南京（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC141",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（4）",
+      "pred": "开源实践奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC158",
+      "lang": "en",
+      "hops": 2,
+      "gold": "北京（6）",
+      "pred": "北京（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC150",
+      "lang": "en",
+      "hops": 3,
+      "gold": "青岛（6）",
+      "pred": "青岛（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC024",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "厦门",
+      "pred": "厦门",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC156",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2021年人工智能研讨会",
+      "pred": "2021年人工智能研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC152",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "杭州（6）",
+      "pred": "杭州（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC133",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "徐洋",
+      "pred": "徐洋",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC079",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "南京（3）",
+      "pred": "南京（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC016",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2021年知识图谱国际会议",
+      "pred": "2021年知识图谱国际会议",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC051",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "青岛（2）",
+      "pred": "青岛（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC027",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "深圳前沿技术公司",
+      "pred": "马晨曦",
+      "abstain": false,
+      "conf": 0.995,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC041",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "深圳数字人文中心",
+      "pred": "深圳数字人文中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC093",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "厦门（4）",
+      "pred": "厦门（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC144",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杭州（5）",
+      "pred": "杭州（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC117",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "周杰",
+      "pred": "周杰",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC163",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "厦门（6）",
+      "pred": "厦门（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC064",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "台北（3）",
+      "pred": "台北（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC101",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "台北（4）",
+      "pred": "台北（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC139",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "苏州交叉创新平台（2）",
+      "pred": "郭景明",
+      "abstain": false,
+      "conf": 0.975,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC154",
+      "lang": "en",
+      "hops": 2,
+      "gold": "西安交叉创新平台（2）",
+      "pred": "西安交叉创新平台（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC153",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京知识工程研究所（2）",
+      "pred": "南京知识工程研究所（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC058",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2024年机器翻译国际会议",
+      "pred": "2024年机器翻译国际会议",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC130",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都（5）",
+      "pred": "成都（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC105",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "马洋",
+      "pred": "马洋",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC136",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港（5）",
+      "pred": "香港（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC056",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "西安数字人文中心",
+      "pred": "西安数字人文中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC002",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2021年知识图谱研讨会",
+      "pred": "2021年知识图谱研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC088",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "北京（3）",
+      "pred": "北京（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC134",
+      "lang": "en",
+      "hops": 3,
+      "gold": "苏州（5）",
+      "pred": "苏州（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC109",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青年创新奖（3）",
+      "pred": "青年创新奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC119",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "徐雨桐",
+      "pred": "徐雨桐",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC073",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州（3）",
+      "pred": "广州（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC070",
+      "lang": "en",
+      "hops": 2,
+      "gold": "上海前沿技术公司",
+      "pred": "上海前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC071",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "卓越研究奖（2）",
+      "pred": "卓越研究奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC055",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "苏州前沿技术公司",
+      "pred": "苏州前沿技术公司",
+      "abstain": false,
+      "conf": 0.661,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC037",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "成都（2）",
+      "pred": "成都（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC094",
+      "lang": "en",
+      "hops": 3,
+      "gold": "北京（4）",
+      "pred": "北京（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC138",
+      "lang": "en",
+      "hops": 3,
+      "gold": "武汉（5）",
+      "pred": "武汉（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC042",
+      "lang": "en",
+      "hops": 2,
+      "gold": "苏州智能计算研究院",
+      "pred": "苏州智能计算研究院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC121",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京（4）",
+      "pred": "南京（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC000",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "成都信息工程学院",
+      "pred": "成都信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC120",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "澳门（4）",
+      "pred": "澳门（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC014",
+      "lang": "en",
+      "hops": 2,
+      "gold": "青岛智能计算研究院",
+      "pred": "青岛智能计算研究院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC115",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "西安（4）",
+      "pred": "西安（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC035",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵静",
+      "pred": "赵静",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC082",
+      "lang": "en",
+      "hops": 3,
+      "gold": "香港（3）",
+      "pred": "香港（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC062",
+      "lang": "en",
+      "hops": 2,
+      "gold": "厦门数字人文中心",
+      "pred": "厦门数字人文中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC007",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵若溪",
+      "pred": "赵若溪",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC111",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "成都交叉创新平台",
+      "pred": "孙望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC155",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "最佳论文奖（4）",
+      "pred": "最佳论文奖（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC087",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "厦门（3）",
+      "pred": "厦门（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC107",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "广州（4）",
+      "pred": "广州（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC029",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖",
+      "pred": "开源实践奖",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC021",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "李静",
+      "pred": "李静",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC081",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "最佳论文奖（2）",
+      "pred": "最佳论文奖（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC045",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "澳门（2）",
+      "pred": "澳门（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC135",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "西安（5）",
+      "pred": "西安（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC113",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杰出贡献奖（3）",
+      "pred": "杰出贡献奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC004",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "上海",
+      "pred": "上海",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC125",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "杭州人工智能实验室（2）",
+      "pred": "杭州人工智能实验室（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC108",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "深圳（4）",
+      "pred": "深圳（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC013",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛信息工程学院",
+      "pred": "青岛信息工程学院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC147",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "陈知行",
+      "pred": "陈知行",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC142",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2017年机器翻译国际会议",
+      "pred": "2017年机器翻译国际会议",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC118",
+      "lang": "en",
+      "hops": 2,
+      "gold": "深圳交叉创新平台（2）",
+      "pred": "深圳交叉创新平台（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC129",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "澳门（5）",
+      "pred": "澳门（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC132",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "厦门智能计算研究院（2）",
+      "pred": "厦门智能计算研究院（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC089",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "周承宇",
+      "pred": "周承宇",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC123",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "最佳论文奖（3）",
+      "pred": "最佳论文奖（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC010",
+      "lang": "en",
+      "hops": 3,
+      "gold": "西安",
+      "pred": "西安",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC167",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "上海智能计算研究院（2）",
+      "pred": "郭承宇",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC040",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "上海（2）",
+      "pred": "上海（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC059",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "台北（2）",
+      "pred": "台北（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC020",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州前沿技术公司",
+      "pred": "广州前沿技术公司",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC103",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵望舒",
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U003",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "刘静",
+      "abstain": false,
+      "conf": 0.919,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U027",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "2017年数据工程研讨会",
+      "abstain": false,
+      "conf": 0.729,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U010",
+      "lang": "lres",
+      "hops": 3,
+      "gold": null,
+      "pred": "成都人工智能实验室",
+      "abstain": false,
+      "conf": 0.903,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U016",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "成都交叉创新平台",
+      "abstain": false,
+      "conf": 0.869,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U015",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "上海（4）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U004",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "高安澜",
+      "abstain": false,
+      "conf": 0.907,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U007",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "杭州（2）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U021",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "王安澜",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U008",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "吴勇",
+      "abstain": false,
+      "conf": 0.878,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U029",
+      "lang": "lres",
+      "hops": 3,
+      "gold": null,
+      "pred": "马磊",
+      "abstain": false,
+      "conf": 0.971,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U000",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "《潮汐笔记》",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U011",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（6）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U014",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "王望舒",
+      "abstain": false,
+      "conf": 0.822,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U002",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "上海数据科学中心（2）",
+      "abstain": false,
+      "conf": 0.784,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U012",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "南京数据科学中心",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U023",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "广州（5）",
+      "abstain": false,
+      "conf": 0.996,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U019",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "上海（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U024",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "2019年人工智能研讨会",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U017",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "黄文博",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U018",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "赵知行",
+      "abstain": false,
+      "conf": 0.839,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U009",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "成都（3）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U025",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "成都（5）",
+      "abstain": false,
+      "conf": 0.431,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U026",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "上海智能计算研究院",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U013",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U005",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（5）",
+      "abstain": false,
+      "conf": 1.0,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U028",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "马晨曦",
+      "abstain": false,
+      "conf": 0.817,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U001",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "王景明",
+      "abstain": false,
+      "conf": 0.884,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U006",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "青岛数字人文中心",
+      "abstain": false,
+      "conf": 0.807,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U022",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "北京数字人文中心（2）",
+      "abstain": false,
+      "conf": 0.805,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U020",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "厦门人工智能实验室",
+      "abstain": false,
+      "conf": 0.793,
+      "path_f1": 0.0
+    }
+  ],
+  "Full-无对比检索": [
+    {
+      "id": "QC067",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "跨学科成果奖（2）",
+      "pred": "跨学科成果奖（2）",
+      "abstain": false,
+      "conf": 0.756,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC066",
+      "lang": "en",
+      "hops": 3,
+      "gold": "深圳（3）",
+      "pred": "澳门（2）",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 0.667
+    },
+    {
+      "id": "QC166",
+      "lang": "en",
+      "hops": 3,
+      "gold": "台北（6）",
+      "pred": "台北（6）",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC085",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（3）",
+      "pred": "开源实践奖（3）",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC076",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "苏州信息工程学院",
+      "pred": "苏州信息工程学院",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC023",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "杭州",
+      "pred": "杭州",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC159",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "杨勇",
+      "pred": "杨勇",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC145",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "何景明",
+      "pred": "何景明",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC069",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "西安信息工程学院",
+      "pred": "西安信息工程学院",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC038",
+      "lang": "en",
+      "hops": 3,
+      "gold": "北京（2）",
+      "pred": "北京（2）",
+      "abstain": false,
+      "conf": 0.744,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC149",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京（5）",
+      "pred": "南京（5）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC137",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "跨学科成果奖（4）",
+      "pred": "跨学科成果奖（4）",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC057",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（2）",
+      "pred": "开源实践奖（2）",
+      "abstain": false,
+      "conf": 0.757,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC031",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "广州",
+      "pred": "广州",
+      "abstain": false,
+      "conf": 0.741,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC048",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杭州前沿技术公司",
+      "pred": "杭州前沿技术公司",
+      "abstain": false,
+      "conf": 0.757,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC052",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港（2）",
+      "pred": "香港（2）",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC161",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "刘若溪",
+      "pred": "刘若溪",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC034",
+      "lang": "en",
+      "hops": 2,
+      "gold": "上海人工智能实验室",
+      "pred": "上海人工智能实验室",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC097",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛前沿技术公司",
+      "pred": "青岛前沿技术公司",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC012",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港",
+      "pred": "香港",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC050",
+      "lang": "en",
+      "hops": 3,
+      "gold": "厦门（2）",
+      "pred": "厦门（2）",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC160",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "武汉智能计算研究院（2）",
+      "pred": "武汉智能计算研究院（2）",
+      "abstain": false,
+      "conf": 0.739,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC015",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "杰出贡献奖",
+      "pred": "杰出贡献奖",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC075",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "高若溪",
+      "pred": "高若溪",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC148",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛（5）",
+      "pred": "青岛（5）",
+      "abstain": false,
+      "conf": 0.744,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC164",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "武汉（6）",
+      "pred": "武汉（6）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC008",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛",
+      "pred": "青岛",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC162",
+      "lang": "en",
+      "hops": 3,
+      "gold": "西安（6）",
+      "pred": "西安（6）",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC054",
+      "lang": "en",
+      "hops": 3,
+      "gold": "深圳（2）",
+      "pred": "深圳（2）",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC046",
+      "lang": "en",
+      "hops": 2,
+      "gold": "广州（2）",
+      "pred": "广州（2）",
+      "abstain": false,
+      "conf": 0.757,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC077",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "吴景明",
+      "pred": "吴景明",
+      "abstain": false,
+      "conf": 0.744,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC030",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2020年机器翻译学术论坛",
+      "pred": "2020年机器翻译学术论坛",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC025",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "最佳论文奖",
+      "pred": "最佳论文奖",
+      "abstain": false,
+      "conf": 0.749,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC092",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "西安（3）",
+      "pred": "西安（3）",
+      "abstain": false,
+      "conf": 0.743,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC110",
+      "lang": "en",
+      "hops": 3,
+      "gold": "苏州（4）",
+      "pred": "苏州（4）",
+      "abstain": false,
+      "conf": 0.756,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC114",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2016年数据工程学术论坛",
+      "pred": "2016年数据工程学术论坛",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC128",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2019年人工智能研讨会",
+      "pred": "2019年人工智能研讨会",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC143",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "北京（5）",
+      "pred": "北京（5）",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC061",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "陈静",
+      "pred": "陈静",
+      "abstain": false,
+      "conf": 0.741,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC009",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "武汉",
+      "pred": "武汉",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC151",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "青年创新奖（4）",
+      "pred": "青年创新奖（4）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC018",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都",
+      "pred": "成都",
+      "abstain": false,
+      "conf": 0.743,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC102",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都（4）",
+      "pred": "成都（4）",
+      "abstain": false,
+      "conf": 0.742,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC084",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州信息工程学院",
+      "pred": "广州信息工程学院",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC060",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "南京（2）",
+      "pred": "南京（2）",
+      "abstain": false,
+      "conf": 0.744,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC141",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（4）",
+      "pred": "开源实践奖（4）",
+      "abstain": false,
+      "conf": 0.749,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC158",
+      "lang": "en",
+      "hops": 2,
+      "gold": "北京（6）",
+      "pred": "北京（6）",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC150",
+      "lang": "en",
+      "hops": 3,
+      "gold": "青岛（6）",
+      "pred": "青岛（6）",
+      "abstain": false,
+      "conf": 0.759,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC024",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "厦门",
+      "pred": "厦门",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC156",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2021年人工智能研讨会",
+      "pred": "2021年人工智能研讨会",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC152",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "杭州（6）",
+      "pred": "杭州（6）",
+      "abstain": false,
+      "conf": 0.744,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC133",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "徐洋",
+      "pred": "徐洋",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC079",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "南京（3）",
+      "pred": "南京（3）",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC016",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2021年知识图谱国际会议",
+      "pred": "2021年知识图谱国际会议",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC051",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "青岛（2）",
+      "pred": "青岛（2）",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC027",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "深圳前沿技术公司",
+      "pred": null,
+      "abstain": true,
+      "conf": 0.493,
+      "path_f1": 0.286
+    },
+    {
+      "id": "QC041",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "深圳数字人文中心",
+      "pred": "深圳数字人文中心",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC093",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "厦门（4）",
+      "pred": "厦门（4）",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC144",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杭州（5）",
+      "pred": "杭州（5）",
+      "abstain": false,
+      "conf": 0.76,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC117",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "周杰",
+      "pred": "周杰",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC163",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "厦门（6）",
+      "pred": "厦门（6）",
+      "abstain": false,
+      "conf": 0.742,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC064",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "台北（3）",
+      "pred": "台北（3）",
+      "abstain": false,
+      "conf": 0.754,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC101",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "台北（4）",
+      "pred": "台北（4）",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC139",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "苏州交叉创新平台（2）",
+      "pred": null,
+      "abstain": true,
+      "conf": 0.625,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC154",
+      "lang": "en",
+      "hops": 2,
+      "gold": "西安交叉创新平台（2）",
+      "pred": "西安交叉创新平台（2）",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC153",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京知识工程研究所（2）",
+      "pred": "南京知识工程研究所（2）",
+      "abstain": false,
+      "conf": 0.74,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC058",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2024年机器翻译国际会议",
+      "pred": "2024年机器翻译国际会议",
+      "abstain": false,
+      "conf": 0.756,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC130",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都（5）",
+      "pred": "成都（5）",
+      "abstain": false,
+      "conf": 0.749,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC105",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "马洋",
+      "pred": "马洋",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC136",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港（5）",
+      "pred": "香港（5）",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC056",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "西安数字人文中心",
+      "pred": "西安数字人文中心",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC002",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2021年知识图谱研讨会",
+      "pred": "2021年知识图谱研讨会",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC088",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "北京（3）",
+      "pred": "北京（3）",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC134",
+      "lang": "en",
+      "hops": 3,
+      "gold": "苏州（5）",
+      "pred": "苏州（5）",
+      "abstain": false,
+      "conf": 0.741,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC109",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青年创新奖（3）",
+      "pred": "青年创新奖（3）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC119",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "徐雨桐",
+      "pred": "徐雨桐",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC073",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州（3）",
+      "pred": "广州（3）",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC070",
+      "lang": "en",
+      "hops": 2,
+      "gold": "上海前沿技术公司",
+      "pred": "上海前沿技术公司",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC071",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "卓越研究奖（2）",
+      "pred": "卓越研究奖（2）",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC055",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "苏州前沿技术公司",
+      "pred": null,
+      "abstain": true,
+      "conf": 0.626,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC037",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "成都（2）",
+      "pred": "成都（2）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC094",
+      "lang": "en",
+      "hops": 3,
+      "gold": "北京（4）",
+      "pred": "北京（4）",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC138",
+      "lang": "en",
+      "hops": 3,
+      "gold": "武汉（5）",
+      "pred": "武汉（5）",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC042",
+      "lang": "en",
+      "hops": 2,
+      "gold": "苏州智能计算研究院",
+      "pred": "苏州智能计算研究院",
+      "abstain": false,
+      "conf": 0.744,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC121",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京（4）",
+      "pred": "南京（4）",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC000",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "成都信息工程学院",
+      "pred": "成都信息工程学院",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC120",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "澳门（4）",
+      "pred": "澳门（4）",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC014",
+      "lang": "en",
+      "hops": 2,
+      "gold": "青岛智能计算研究院",
+      "pred": "青岛智能计算研究院",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC115",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "西安（4）",
+      "pred": "西安（4）",
+      "abstain": false,
+      "conf": 0.754,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC035",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵静",
+      "pred": "赵静",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC082",
+      "lang": "en",
+      "hops": 3,
+      "gold": "香港（3）",
+      "pred": "香港（3）",
+      "abstain": false,
+      "conf": 0.756,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC062",
+      "lang": "en",
+      "hops": 2,
+      "gold": "厦门数字人文中心",
+      "pred": "厦门数字人文中心",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC007",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵若溪",
+      "pred": "赵若溪",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC111",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "成都交叉创新平台",
+      "pred": null,
+      "abstain": true,
+      "conf": 0.617,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC155",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "最佳论文奖（4）",
+      "pred": "最佳论文奖（4）",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC087",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "厦门（3）",
+      "pred": "厦门（3）",
+      "abstain": false,
+      "conf": 0.74,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC107",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "广州（4）",
+      "pred": "广州（4）",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC029",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖",
+      "pred": "开源实践奖",
+      "abstain": false,
+      "conf": 0.759,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC021",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "李静",
+      "pred": "李静",
+      "abstain": false,
+      "conf": 0.757,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC081",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "最佳论文奖（2）",
+      "pred": "最佳论文奖（2）",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC045",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "澳门（2）",
+      "pred": "澳门（2）",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC135",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "西安（5）",
+      "pred": "西安（5）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC113",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杰出贡献奖（3）",
+      "pred": "杰出贡献奖（3）",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC004",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "上海",
+      "pred": "上海",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC125",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "杭州人工智能实验室（2）",
+      "pred": "杭州人工智能实验室（2）",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC108",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "深圳（4）",
+      "pred": "深圳（4）",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC013",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛信息工程学院",
+      "pred": "青岛信息工程学院",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC147",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "陈知行",
+      "pred": "陈知行",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC142",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2017年机器翻译国际会议",
+      "pred": "2017年机器翻译国际会议",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC118",
+      "lang": "en",
+      "hops": 2,
+      "gold": "深圳交叉创新平台（2）",
+      "pred": "深圳交叉创新平台（2）",
+      "abstain": false,
+      "conf": 0.743,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC129",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "澳门（5）",
+      "pred": "澳门（5）",
+      "abstain": false,
+      "conf": 0.74,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC132",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "厦门智能计算研究院（2）",
+      "pred": "厦门智能计算研究院（2）",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC089",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "周承宇",
+      "pred": "周承宇",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC123",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "最佳论文奖（3）",
+      "pred": "最佳论文奖（3）",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC010",
+      "lang": "en",
+      "hops": 3,
+      "gold": "西安",
+      "pred": "西安",
+      "abstain": false,
+      "conf": 0.749,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC167",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "上海智能计算研究院（2）",
+      "pred": null,
+      "abstain": true,
+      "conf": 0.626,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC040",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "上海（2）",
+      "pred": "上海（2）",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC059",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "台北（2）",
+      "pred": "台北（2）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC020",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州前沿技术公司",
+      "pred": "广州前沿技术公司",
+      "abstain": false,
+      "conf": 0.739,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC103",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵望舒",
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 0.742,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U003",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.583,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U027",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.487,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U010",
+      "lang": "lres",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.627,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U016",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.492,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U015",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "成都（3）",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U004",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "台北",
+      "abstain": false,
+      "conf": 0.756,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U007",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "杭州（2）",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U021",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "王安澜",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U008",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.483,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U029",
+      "lang": "lres",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.617,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U000",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.586,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U011",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（6）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U014",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.483,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U002",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.401,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U012",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.473,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U023",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.593,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U019",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.589,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U024",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "2024年自然语言处理研讨会",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U017",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "黄文博",
+      "abstain": false,
+      "conf": 0.749,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U018",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "最佳论文奖",
+      "abstain": false,
+      "conf": 0.749,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U009",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.481,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U025",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 0.742,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U026",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "上海智能计算研究院",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U013",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 0.742,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U005",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（5）",
+      "abstain": false,
+      "conf": 0.743,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U028",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.499,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U001",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "西安（4）",
+      "abstain": false,
+      "conf": 0.754,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U006",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.499,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U022",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "台北（2）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U020",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.493,
+      "path_f1": 1.0
+    }
+  ],
+  "Full-Hybrid": [
+    {
+      "id": "QC067",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "跨学科成果奖（2）",
+      "pred": "跨学科成果奖（2）",
+      "abstain": false,
+      "conf": 0.756,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC066",
+      "lang": "en",
+      "hops": 3,
+      "gold": "深圳（3）",
+      "pred": "澳门（2）",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 0.667
+    },
+    {
+      "id": "QC166",
+      "lang": "en",
+      "hops": 3,
+      "gold": "台北（6）",
+      "pred": "台北（6）",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC085",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（3）",
+      "pred": "开源实践奖（3）",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC076",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "苏州信息工程学院",
+      "pred": "苏州信息工程学院",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC023",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "杭州",
+      "pred": "杭州",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC159",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "杨勇",
+      "pred": "杨勇",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC145",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "何景明",
+      "pred": "何景明",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC069",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "西安信息工程学院",
+      "pred": "西安信息工程学院",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC038",
+      "lang": "en",
+      "hops": 3,
+      "gold": "北京（2）",
+      "pred": "北京（2）",
+      "abstain": false,
+      "conf": 0.744,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC149",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京（5）",
+      "pred": "南京（5）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC137",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "跨学科成果奖（4）",
+      "pred": "跨学科成果奖（4）",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC057",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（2）",
+      "pred": "开源实践奖（2）",
+      "abstain": false,
+      "conf": 0.757,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC031",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "广州",
+      "pred": "广州",
+      "abstain": false,
+      "conf": 0.741,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC048",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杭州前沿技术公司",
+      "pred": "杭州前沿技术公司",
+      "abstain": false,
+      "conf": 0.757,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC052",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港（2）",
+      "pred": "香港（2）",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC161",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "刘若溪",
+      "pred": "刘若溪",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC034",
+      "lang": "en",
+      "hops": 2,
+      "gold": "上海人工智能实验室",
+      "pred": "上海人工智能实验室",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC097",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛前沿技术公司",
+      "pred": "青岛前沿技术公司",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC012",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港",
+      "pred": "香港",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC050",
+      "lang": "en",
+      "hops": 3,
+      "gold": "厦门（2）",
+      "pred": "厦门（2）",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC160",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "武汉智能计算研究院（2）",
+      "pred": "武汉智能计算研究院（2）",
+      "abstain": false,
+      "conf": 0.739,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC015",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "杰出贡献奖",
+      "pred": "杰出贡献奖",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC075",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "高若溪",
+      "pred": "高若溪",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC148",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛（5）",
+      "pred": "青岛（5）",
+      "abstain": false,
+      "conf": 0.744,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC164",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "武汉（6）",
+      "pred": "武汉（6）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC008",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛",
+      "pred": "青岛",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC162",
+      "lang": "en",
+      "hops": 3,
+      "gold": "西安（6）",
+      "pred": "西安（6）",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC054",
+      "lang": "en",
+      "hops": 3,
+      "gold": "深圳（2）",
+      "pred": "深圳（2）",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC046",
+      "lang": "en",
+      "hops": 2,
+      "gold": "广州（2）",
+      "pred": "广州（2）",
+      "abstain": false,
+      "conf": 0.757,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC077",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "吴景明",
+      "pred": "吴景明",
+      "abstain": false,
+      "conf": 0.744,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC030",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2020年机器翻译学术论坛",
+      "pred": "2020年机器翻译学术论坛",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC025",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "最佳论文奖",
+      "pred": "最佳论文奖",
+      "abstain": false,
+      "conf": 0.749,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC092",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "西安（3）",
+      "pred": "西安（3）",
+      "abstain": false,
+      "conf": 0.743,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC110",
+      "lang": "en",
+      "hops": 3,
+      "gold": "苏州（4）",
+      "pred": "苏州（4）",
+      "abstain": false,
+      "conf": 0.756,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC114",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2016年数据工程学术论坛",
+      "pred": "2016年数据工程学术论坛",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC128",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2019年人工智能研讨会",
+      "pred": "2019年人工智能研讨会",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC143",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "北京（5）",
+      "pred": "北京（5）",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC061",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "陈静",
+      "pred": "陈静",
+      "abstain": false,
+      "conf": 0.741,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC009",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "武汉",
+      "pred": "武汉",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC151",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "青年创新奖（4）",
+      "pred": "青年创新奖（4）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC018",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都",
+      "pred": "成都",
+      "abstain": false,
+      "conf": 0.743,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC102",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都（4）",
+      "pred": "成都（4）",
+      "abstain": false,
+      "conf": 0.742,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC084",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州信息工程学院",
+      "pred": "广州信息工程学院",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC060",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "南京（2）",
+      "pred": "南京（2）",
+      "abstain": false,
+      "conf": 0.744,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC141",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖（4）",
+      "pred": "开源实践奖（4）",
+      "abstain": false,
+      "conf": 0.749,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC158",
+      "lang": "en",
+      "hops": 2,
+      "gold": "北京（6）",
+      "pred": "北京（6）",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC150",
+      "lang": "en",
+      "hops": 3,
+      "gold": "青岛（6）",
+      "pred": "青岛（6）",
+      "abstain": false,
+      "conf": 0.759,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC024",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "厦门",
+      "pred": "厦门",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC156",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2021年人工智能研讨会",
+      "pred": "2021年人工智能研讨会",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC152",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "杭州（6）",
+      "pred": "杭州（6）",
+      "abstain": false,
+      "conf": 0.744,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC133",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "徐洋",
+      "pred": "徐洋",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC079",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "南京（3）",
+      "pred": "南京（3）",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC016",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "2021年知识图谱国际会议",
+      "pred": "2021年知识图谱国际会议",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC051",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "青岛（2）",
+      "pred": "青岛（2）",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC027",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "深圳前沿技术公司",
+      "pred": null,
+      "abstain": true,
+      "conf": 0.625,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC041",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "深圳数字人文中心",
+      "pred": "深圳数字人文中心",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC093",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "厦门（4）",
+      "pred": "厦门（4）",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC144",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杭州（5）",
+      "pred": "杭州（5）",
+      "abstain": false,
+      "conf": 0.76,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC117",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "周杰",
+      "pred": "周杰",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC163",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "厦门（6）",
+      "pred": "厦门（6）",
+      "abstain": false,
+      "conf": 0.742,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC064",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "台北（3）",
+      "pred": "台北（3）",
+      "abstain": false,
+      "conf": 0.754,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC101",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "台北（4）",
+      "pred": "台北（4）",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC139",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "苏州交叉创新平台（2）",
+      "pred": null,
+      "abstain": true,
+      "conf": 0.639,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC154",
+      "lang": "en",
+      "hops": 2,
+      "gold": "西安交叉创新平台（2）",
+      "pred": "西安交叉创新平台（2）",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC153",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京知识工程研究所（2）",
+      "pred": "南京知识工程研究所（2）",
+      "abstain": false,
+      "conf": 0.74,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC058",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2024年机器翻译国际会议",
+      "pred": "2024年机器翻译国际会议",
+      "abstain": false,
+      "conf": 0.756,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC130",
+      "lang": "en",
+      "hops": 2,
+      "gold": "成都（5）",
+      "pred": "成都（5）",
+      "abstain": false,
+      "conf": 0.749,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC105",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "马洋",
+      "pred": "马洋",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC136",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "香港（5）",
+      "pred": "香港（5）",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC056",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "西安数字人文中心",
+      "pred": "西安数字人文中心",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC002",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2021年知识图谱研讨会",
+      "pred": "2021年知识图谱研讨会",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC088",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "北京（3）",
+      "pred": "北京（3）",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC134",
+      "lang": "en",
+      "hops": 3,
+      "gold": "苏州（5）",
+      "pred": "苏州（5）",
+      "abstain": false,
+      "conf": 0.741,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC109",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青年创新奖（3）",
+      "pred": "青年创新奖（3）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC119",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "徐雨桐",
+      "pred": "徐雨桐",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC073",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州（3）",
+      "pred": "广州（3）",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC070",
+      "lang": "en",
+      "hops": 2,
+      "gold": "上海前沿技术公司",
+      "pred": "上海前沿技术公司",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC071",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "卓越研究奖（2）",
+      "pred": "卓越研究奖（2）",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC055",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "苏州前沿技术公司",
+      "pred": null,
+      "abstain": true,
+      "conf": 0.495,
+      "path_f1": 0.0
+    },
+    {
+      "id": "QC037",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "成都（2）",
+      "pred": "成都（2）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC094",
+      "lang": "en",
+      "hops": 3,
+      "gold": "北京（4）",
+      "pred": "北京（4）",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC138",
+      "lang": "en",
+      "hops": 3,
+      "gold": "武汉（5）",
+      "pred": "武汉（5）",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC042",
+      "lang": "en",
+      "hops": 2,
+      "gold": "苏州智能计算研究院",
+      "pred": "苏州智能计算研究院",
+      "abstain": false,
+      "conf": 0.744,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC121",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "南京（4）",
+      "pred": "南京（4）",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC000",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "成都信息工程学院",
+      "pred": "成都信息工程学院",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC120",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "澳门（4）",
+      "pred": "澳门（4）",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC014",
+      "lang": "en",
+      "hops": 2,
+      "gold": "青岛智能计算研究院",
+      "pred": "青岛智能计算研究院",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC115",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "西安（4）",
+      "pred": "西安（4）",
+      "abstain": false,
+      "conf": 0.754,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC035",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵静",
+      "pred": "赵静",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC082",
+      "lang": "en",
+      "hops": 3,
+      "gold": "香港（3）",
+      "pred": "香港（3）",
+      "abstain": false,
+      "conf": 0.756,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC062",
+      "lang": "en",
+      "hops": 2,
+      "gold": "厦门数字人文中心",
+      "pred": "厦门数字人文中心",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC007",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵若溪",
+      "pred": "赵若溪",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC111",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "成都交叉创新平台",
+      "pred": null,
+      "abstain": true,
+      "conf": 0.631,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC155",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "最佳论文奖（4）",
+      "pred": "最佳论文奖（4）",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC087",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "厦门（3）",
+      "pred": "厦门（3）",
+      "abstain": false,
+      "conf": 0.74,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC107",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "广州（4）",
+      "pred": "广州（4）",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC029",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "开源实践奖",
+      "pred": "开源实践奖",
+      "abstain": false,
+      "conf": 0.759,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC021",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "李静",
+      "pred": "李静",
+      "abstain": false,
+      "conf": 0.757,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC081",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "最佳论文奖（2）",
+      "pred": "最佳论文奖（2）",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC045",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "澳门（2）",
+      "pred": "澳门（2）",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC135",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "西安（5）",
+      "pred": "西安（5）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC113",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "杰出贡献奖（3）",
+      "pred": "杰出贡献奖（3）",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC004",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "上海",
+      "pred": "上海",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC125",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "杭州人工智能实验室（2）",
+      "pred": "杭州人工智能实验室（2）",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC108",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "深圳（4）",
+      "pred": "深圳（4）",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC013",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "青岛信息工程学院",
+      "pred": "青岛信息工程学院",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC147",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "陈知行",
+      "pred": "陈知行",
+      "abstain": false,
+      "conf": 0.746,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC142",
+      "lang": "en",
+      "hops": 2,
+      "gold": "2017年机器翻译国际会议",
+      "pred": "2017年机器翻译国际会议",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC118",
+      "lang": "en",
+      "hops": 2,
+      "gold": "深圳交叉创新平台（2）",
+      "pred": "深圳交叉创新平台（2）",
+      "abstain": false,
+      "conf": 0.743,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC129",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "澳门（5）",
+      "pred": "澳门（5）",
+      "abstain": false,
+      "conf": 0.74,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC132",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "厦门智能计算研究院（2）",
+      "pred": "厦门智能计算研究院（2）",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC089",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "周承宇",
+      "pred": "周承宇",
+      "abstain": false,
+      "conf": 0.753,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC123",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "最佳论文奖（3）",
+      "pred": "最佳论文奖（3）",
+      "abstain": false,
+      "conf": 0.75,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC010",
+      "lang": "en",
+      "hops": 3,
+      "gold": "西安",
+      "pred": "西安",
+      "abstain": false,
+      "conf": 0.749,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC167",
+      "lang": "lres",
+      "hops": 3,
+      "gold": "上海智能计算研究院（2）",
+      "pred": null,
+      "abstain": true,
+      "conf": 0.626,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC040",
+      "lang": "zh",
+      "hops": 3,
+      "gold": "上海（2）",
+      "pred": "上海（2）",
+      "abstain": false,
+      "conf": 0.747,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC059",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "台北（2）",
+      "pred": "台北（2）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC020",
+      "lang": "zh",
+      "hops": 2,
+      "gold": "广州前沿技术公司",
+      "pred": "广州前沿技术公司",
+      "abstain": false,
+      "conf": 0.739,
+      "path_f1": 1.0
+    },
+    {
+      "id": "QC103",
+      "lang": "lres",
+      "hops": 2,
+      "gold": "赵望舒",
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 0.742,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U003",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.583,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U027",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.48,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U010",
+      "lang": "lres",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.493,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U016",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.492,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U015",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.589,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U004",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.497,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U007",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "杭州（2）",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U021",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "王安澜",
+      "abstain": false,
+      "conf": 0.745,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U008",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.483,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U029",
+      "lang": "lres",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.634,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U000",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.586,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U011",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（6）",
+      "abstain": false,
+      "conf": 0.751,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U014",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.483,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U002",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.401,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U012",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": "南京数据科学中心",
+      "abstain": false,
+      "conf": 0.743,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U023",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.582,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U019",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.589,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U024",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "2019年人工智能研讨会",
+      "abstain": false,
+      "conf": 0.748,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U017",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "黄文博",
+      "abstain": false,
+      "conf": 0.749,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U018",
+      "lang": "zh",
+      "hops": 3,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.401,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U009",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "成都（3）",
+      "abstain": false,
+      "conf": 0.755,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U025",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.233,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U026",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": "上海智能计算研究院",
+      "abstain": false,
+      "conf": 0.752,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U013",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": "赵望舒",
+      "abstain": false,
+      "conf": 0.742,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U005",
+      "lang": "en",
+      "hops": 3,
+      "gold": null,
+      "pred": "武汉（5）",
+      "abstain": false,
+      "conf": 0.743,
+      "path_f1": 0.0
+    },
+    {
+      "id": "U028",
+      "lang": "en",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.499,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U001",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.486,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U006",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.488,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U022",
+      "lang": "lres",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.401,
+      "path_f1": 1.0
+    },
+    {
+      "id": "U020",
+      "lang": "zh",
+      "hops": 2,
+      "gold": null,
+      "pred": null,
+      "abstain": true,
+      "conf": 0.401,
+      "path_f1": 1.0
+    }
+  ]
+}
