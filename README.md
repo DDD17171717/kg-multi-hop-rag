@@ -111,9 +111,11 @@ export KMR_LLM_MODEL="your-model"
 5. 40–55 s：点击不可回答示例，展示「主动拒答」与幻觉抑制；
 6. 55–60 s：下滑展示对比实验表与 GitHub 仓库地址。
 
-## 6. GitHub 上传
+## 6. GitHub 仓库
 
-本地仓库已初始化并完成首次提交。上传方式（任选其一）：
+本项目仓库地址：https://github.com/DDD17171717/kg-multi-hop-rag
+
+如需推送到本地仓库的其他分支或重新上传，可使用以下方式：
 
 ```bash
 # 方式 A：已安装 GitHub CLI 并登录
